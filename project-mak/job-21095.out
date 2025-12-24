@@ -1,0 +1,10 @@
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/mfazlic/project-mak/for_gpu_3.py", line 5, in <module>
+    init_image = Image.open("person.jpg").convert("RGB")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/PIL/Image.py", line 3493, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'person.jpg'

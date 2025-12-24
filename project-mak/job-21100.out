@@ -1,0 +1,15 @@
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+HF_HOME = /home/mfazlic/hf
+HF_HUB_CACHE = /home/mfazlic/hf/hub
+torch.cuda.is_available() ?= True
+torch.version.cuda ?= 12.8
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:   7%|▋         | 1/15 [00:00<00:05,  2.37it/s]Fetching 15 files:  27%|██▋       | 4/15 [00:07<00:23,  2.10s/it]Fetching 15 files:  47%|████▋     | 7/15 [00:11<00:13,  1.69s/it]Fetching 15 files:  87%|████████▋ | 13/15 [00:14<00:01,  1.09it/s]Fetching 15 files: 100%|██████████| 15/15 [00:14<00:00,  1.04it/s]
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  3.85it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  29%|██▊       | 2/7 [00:01<00:03,  1.29it/s]Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:02,  1.75it/s]Loading pipeline components...:  86%|████████▌ | 6/7 [00:03<00:00,  1.44it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:04<00:00,  1.73it/s]
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2186: FutureWarning: `enable_vae_slicing` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_slicing()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_slicing()`.
+  deprecate(
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2213: FutureWarning: `enable_vae_tiling` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_tiling()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_tiling()`.
+  deprecate(
+  0%|          | 0/13 [00:00<?, ?it/s]  8%|▊         | 1/13 [00:00<00:04,  3.00it/s] 23%|██▎       | 3/13 [00:00<00:01,  6.31it/s] 31%|███       | 4/13 [00:00<00:01,  7.21it/s] 46%|████▌     | 6/13 [00:00<00:00,  8.49it/s] 54%|█████▍    | 7/13 [00:00<00:00,  8.82it/s] 62%|██████▏   | 8/13 [00:01<00:00,  9.10it/s] 69%|██████▉   | 9/13 [00:01<00:00,  9.32it/s] 77%|███████▋  | 10/13 [00:01<00:00,  9.47it/s] 85%|████████▍ | 11/13 [00:01<00:00,  9.60it/s] 92%|█████████▏| 12/13 [00:01<00:00,  9.68it/s]100%|██████████| 13/13 [00:01<00:00,  9.73it/s]100%|██████████| 13/13 [00:01<00:00,  8.46it/s]
+Saved highest_qual_edited.png

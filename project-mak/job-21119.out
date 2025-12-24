@@ -1,0 +1,15 @@
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+HF_HOME = /home/mfazlic/hf
+HF_HUB_CACHE = /home/mfazlic/hf/hub
+torch.cuda.is_available() ?= True
+torch.version.cuda ?= 12.8
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  6.73it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:00,  4.38it/s]Loading pipeline components...:  57%|█████▋    | 4/7 [00:02<00:02,  1.12it/s]Loading pipeline components...:  86%|████████▌ | 6/7 [00:03<00:00,  1.52it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:03<00:00,  1.99it/s]
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2186: FutureWarning: `enable_vae_slicing` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_slicing()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_slicing()`.
+  deprecate(
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2213: FutureWarning: `enable_vae_tiling` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_tiling()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_tiling()`.
+  deprecate(
+  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:01<00:08,  1.20s/it] 25%|██▌       | 2/8 [00:01<00:05,  1.18it/s] 38%|███▊      | 3/8 [00:02<00:03,  1.37it/s] 50%|█████     | 4/8 [00:02<00:02,  1.48it/s] 62%|██████▎   | 5/8 [00:03<00:01,  1.55it/s] 75%|███████▌  | 6/8 [00:04<00:01,  1.59it/s] 88%|████████▊ | 7/8 [00:04<00:00,  1.62it/s]100%|██████████| 8/8 [00:05<00:00,  1.64it/s]100%|██████████| 8/8 [00:05<00:00,  1.49it/s]
+Potential NSFW content was detected in one or more images. A black image will be returned instead. Try again with a different prompt and/or seed.
+Saved /home/mfazlic/final.png

@@ -1,0 +1,51 @@
+CACHE_BASE=/tmp/mfazlic
+Filesystem                  Size  Used Avail Use% Mounted on
+/dev/mapper/system-scratch  376G   66G  311G  18% /tmp
+HF_HOME = /tmp/mfazlic/hf
+HF_HUB_CACHE = /tmp/mfazlic/hf/hub
+torch.cuda.is_available() ?= True
+torch.version.cuda ?= 12.8
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files:   6%|▋         | 1/16 [00:00<00:05,  2.77it/s]Fetching 16 files:  12%|█▎        | 2/16 [00:00<00:03,  4.51it/s]Fetching 16 files:  25%|██▌       | 4/16 [00:00<00:01,  7.35it/s]Fetching 16 files:  31%|███▏      | 5/16 [00:08<00:29,  2.65s/it]Fetching 16 files:  50%|█████     | 8/16 [00:11<00:12,  1.55s/it]Fetching 16 files:  88%|████████▊ | 14/16 [00:14<00:01,  1.07it/s]Fetching 16 files: 100%|██████████| 16/16 [00:14<00:00,  1.11it/s]
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:02,  2.19it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:01<00:03,  1.65it/s]An error occurred while trying to fetch /tmp/mfazlic/hf/hub/models--runwayml--stable-diffusion-inpainting/snapshots/8a4288a76071f7280aedbdb3253bdb9e9d5d84bb/vae: Error no file named diffusion_pytorch_model.safetensors found in directory /tmp/mfazlic/hf/hub/models--runwayml--stable-diffusion-inpainting/snapshots/8a4288a76071f7280aedbdb3253bdb9e9d5d84bb/vae.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+Loading pipeline components...:  57%|█████▋    | 4/7 [00:01<00:00,  3.50it/s]An error occurred while trying to fetch /tmp/mfazlic/hf/hub/models--runwayml--stable-diffusion-inpainting/snapshots/8a4288a76071f7280aedbdb3253bdb9e9d5d84bb/unet: Error no file named diffusion_pytorch_model.safetensors found in directory /tmp/mfazlic/hf/hub/models--runwayml--stable-diffusion-inpainting/snapshots/8a4288a76071f7280aedbdb3253bdb9e9d5d84bb/unet.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:02<00:01,  1.77it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:02<00:00,  2.68it/s]
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2186: FutureWarning: `enable_vae_slicing` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_slicing()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_slicing()`.
+  deprecate(
+/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py:2213: FutureWarning: `enable_vae_tiling` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_tiling()` on a `StableDiffusionImg2ImgPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_tiling()`.
+  deprecate(
+  0%|          | 0/8 [00:00<?, ?it/s]  0%|          | 0/8 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/mfazlic/project-mak/for_gpu_3.py", line 38, in <module>
+    out = pipe(
+          ^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion_img2img.py", line 1101, in __call__
+    noise_pred = self.unet(
+                 ^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_condition.py", line 1106, in forward
+    sample = self.conv_in(sample)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mfazlic/mak_dl_env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 543, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: Given groups=1, weight of size [320, 9, 3, 3], expected input[2, 4, 90, 160] to have 9 channels, but got 4 channels instead
